@@ -1,0 +1,533 @@
+:root {
+    --font-default: "Open Sans", sans-serif;
+    --font-sm-headers: "Inter", sans-serif;
+    --font-lg-headers: "Amatic SC", sans-serif;
+    --black: #212529;
+    --dark-grey: #37373f;
+    --grey: #7f7f90;
+    --light-grey: #eee;
+    --dark-red: #CE1212;
+    --light-red: #DD5959;
+}
+
+@media screen and (max-width: 400px) {
+    /* ===========> Home Section <=========== */
+    .home-section .home-content .home-content-btns {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+    .container {
+        padding-inline: 5px;
+        max-width: 540px;
+    }
+    /* ===========> Footer Section <=========== */
+    .footer-section .footer-subscribe form {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        
+    }
+    .footer-section .footer-subscribe form .footer-input {
+        width: 75%;
+    }
+    .footer-section .footer-subscribe form .subscribe-btn {
+        width: 25%;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 992px) {
+    .container {
+        padding-inline: 5px;
+        max-width: 720px;
+    }
+    /* ===========> Chefs Section <=========== */
+    .chefs-section .chefs-content {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .chefs-section .chefs-content .chefs-card {
+        width: calc(calc(100% - 30px) / 2);
+    }
+    /* ===========> Gallery Section <=========== */
+    .gallery-section .gallery-content {
+        flex-direction: column;
+        flex-wrap: wrap;
+        height: 1400px;
+    }
+    .gallery-section .gallery-content .gallery-card {
+        width: calc(calc(100% - 20px) / 2);
+    }
+    /* ===========> Contact Section <=========== */
+    .contact-section .contact-info {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .contact-section .contact-info .contact-box {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    /* ===========> Footer Section <=========== */
+    .footer-section .footer-subscribe form {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    .footer-section .footer-subscribe form .footer-input {
+        width: 75%;
+    }
+    .footer-section .footer-subscribe form .subscribe-btn {
+        width: 25%;
+    }
+}
+
+@media screen and (min-width: 993px) and (max-width: 1200px) {
+    .container {
+        padding-inline: 5px;
+        width: 980px;
+    }
+    /* ===========> Home Section <=========== */
+    .home-section .container {
+        flex-direction: row-reverse;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .home-section .home-img,
+    .home-section .home-content {
+        width: 40%;
+    }
+    .home-section .home-content {
+        text-align: left;
+    }
+    .home-section .home-content .home-content-btns {
+        justify-content: flex-start;
+    }
+    .home-section .home-content .home-content-btns .btn-1 {
+        border-top-left-radius: 0; 
+        border-top-right-radius: 358.4px;
+        border-bottom-left-radius: 358.4px;
+        border-bottom-right-radius: 358.4px;
+    }
+    /* ===========> Chefs Section <=========== */
+    .chefs-section .chefs-content {
+        display: flex;
+        flex-direction: row;
+        flex-wrap:nowrap;
+    }
+    .chefs-section .chefs-content .chefs-card {
+        width: calc(calc(100% - 60px) / 3);
+    }
+    /* ===========> Gallery Section <=========== */
+    .gallery-section .gallery-content {
+        flex-direction: column;
+        flex-wrap: wrap;
+        height: 850px;
+    }
+    .gallery-section .gallery-content .gallery-card {
+        width: calc(calc(100% - 40px) / 3);
+    }
+    .gallery-section .gallery-content .gallery-1 {
+        order: 1;
+    }
+    .gallery-section .gallery-content .gallery-2 {
+        order: 5;
+    }
+    .gallery-section .gallery-content .gallery-3 {
+        order: 2;
+    }
+    .gallery-section .gallery-content .gallery-4 {
+        order: 4;
+    }
+    .gallery-section .gallery-content .gallery-5 {
+        order: 3;
+    }
+    .gallery-section .gallery-content .gallery-6 {
+        order: 6;
+    }
+    .gallery-section .gallery-content .gallery-7 {
+        order: 7;
+    }
+    /* ===========> Contact Section <=========== */
+    .contact-section .contact-info {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .contact-section .contact-info .contact-box {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    .contact-section .contact-form .main-inputs {
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    .contact-section .contact-form .main-inputs .input {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    /* ===========> Footer Section <=========== */
+    .footer-section .container {
+        display: flex;
+        flex-direction: row;
+    }
+    .footer-section .footer-about {
+        width: calc(calc(100% - 20px) / 2);
+        order: 1;
+    }
+    .footer-section .footer-subscribe {
+        width: 100%;
+        order: 3;
+    }
+    .footer-section .footer-contact{
+        width: calc(calc(100% - 20px) / 2);
+        order: 2;
+    }
+    .footer-section .footer-subscribe form {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    .footer-section .footer-subscribe form .footer-input {
+        width: 75%;
+    }
+    .footer-section .footer-subscribe form .subscribe-btn {
+        width: 25%;
+    }
+}
+
+@media screen and (min-width: 1201px) and (max-width: 1400px) {
+    .container {
+        padding-inline: 5px;
+        max-width: 1140px;
+    }
+    /* ===========> Navbar Section <=========== */
+    .navbar-section ul.nav-links {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding-block: 5px;
+    }
+    .navbar-section ul.nav-links li {
+        padding: 5px 15px;
+    }
+    .navbar-section ul.nav-links li a {
+        font-family: var(--font-default);
+        color: var(--grey);
+        font-size: 17px;
+        font-weight: 600;
+        position: relative;
+        transition: all 0.4s;
+    }
+    .navbar-section ul.nav-links li a.active {
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--black);
+    }
+    .navbar-section ul.nav-links li a:hover {
+        color: var(--black);
+    }
+    .navbar-section ul.nav-links li a::after {
+        position: absolute;
+        content: "";
+        width: 0%;
+        height: 2px;
+        left: 0;
+        bottom: -50%;
+        background-color: var(--dark-red);
+        transition: all 0.4s;
+    } 
+    .navbar-section ul.nav-links li a.active::after {
+        width: 100%;
+    } 
+    .navbar-section ul.nav-links li a:hover::after {
+        width: 100%;
+    } 
+    .navbar-section .nav-icons .list {
+        display: none;
+    }
+    /* ===========> Home Section <=========== */
+    .home-section {
+        height: 100vh;
+    }
+    .home-section .container {
+        flex-direction: row-reverse;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .home-section .home-img,
+    .home-section .home-content {
+        width: 40%;
+    }
+    .home-section .home-content {
+        text-align: left;
+    }
+    .home-section .home-content .home-content-btns {
+        justify-content: flex-start;
+    }
+    .home-section .home-content .home-content-btns .btn-1 {
+        border-top-left-radius: 0; 
+        border-top-right-radius: 358.4px;
+        border-bottom-left-radius: 358.4px;
+        border-bottom-right-radius: 358.4px;
+    }
+    /* ===========> Chefs Section <=========== */
+    .chefs-section .chefs-content {
+        display: flex;
+        flex-direction: row;
+        flex-wrap:nowrap;
+    }
+    .chefs-section .chefs-content .chefs-card {
+        width: calc(calc(100% - 60px) / 3);
+    }
+    /* ===========> Gallery Section <=========== */
+    .gallery-section .gallery-content {
+        flex-direction: column;
+        flex-wrap: wrap;
+        height: 1000px;
+    }
+    .gallery-section .gallery-content .gallery-card {
+        width: calc(calc(100% - 40px) / 3);
+    }
+    .gallery-section .gallery-content .gallery-1 {
+        order: 1;
+    }
+    .gallery-section .gallery-content .gallery-2 {
+        order: 5;
+    }
+    .gallery-section .gallery-content .gallery-3 {
+        order: 2;
+    }
+    .gallery-section .gallery-content .gallery-4 {
+        order: 4;
+    }
+    .gallery-section .gallery-content .gallery-5 {
+        order: 3;
+    }
+    .gallery-section .gallery-content .gallery-6 {
+        order: 6;
+    }
+    .gallery-section .gallery-content .gallery-7 {
+        order: 7;
+    }
+    /* ===========> Contact Section <=========== */
+    .contact-section .contact-info {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .contact-section .contact-info .contact-box {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    .contact-section .contact-form .main-inputs {
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    .contact-section .contact-form .main-inputs .input {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    /* ===========> Footer Section <=========== */
+    .footer-section .container {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    .footer-section .footer-about {
+        width: 25%;
+    }
+    .footer-section .footer-subscribe {
+        width: 50%;
+    }
+    .footer-section .footer-contact{
+        width: 25%;
+    }
+    .footer-section .footer-subscribe form {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    .footer-section .footer-subscribe form .footer-input {
+        width: 75%;
+    }
+    .footer-section .footer-subscribe form .subscribe-btn {
+        width: 25%;
+    }
+}
+
+@media screen and (min-width: 1401px) {
+    .container {
+        padding-inline: 5px;
+        max-width: 1320px;
+    }
+    /* ===========> Navbar Section <=========== */
+    .navbar-section ul.nav-links {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding-block: 5px;
+    }
+    .navbar-section ul.nav-links li {
+        padding: 5px 15px;
+    }
+    .navbar-section ul.nav-links li a {
+        font-family: var(--font-default);
+        color: var(--grey);
+        font-size: 17px;
+        font-weight: 600;
+        position: relative;
+        transition: all 0.4s;
+    }
+    .navbar-section ul.nav-links li a.active {
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--black);
+    }
+    .navbar-section ul.nav-links li a:hover {
+        color: var(--black);
+    }
+    .navbar-section ul.nav-links li a::after {
+        position: absolute;
+        content: "";
+        width: 0%;
+        height: 2px;
+        left: 0;
+        bottom: -50%;
+        background-color: var(--dark-red);
+        transition: all 0.4s;
+    } 
+    .navbar-section ul.nav-links li a.active::after {
+        width: 100%;
+    } 
+    .navbar-section ul.nav-links li a:hover::after {
+        width: 100%;
+    } 
+    .navbar-section .nav-icons .list {
+        display: none;
+    }
+    /* ===========> Home Section <=========== */
+    .home-section {
+        height: 100vh;
+    }
+    .home-section .container {
+        flex-direction: row-reverse;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .home-section .home-img,
+    .home-section .home-content {
+        width: 40%;
+    }
+    .home-section .home-content {
+        text-align: left;
+    }
+    .home-section .home-content .home-content-btns {
+        justify-content: flex-start;
+    }
+    .home-section .home-content .home-content-btns .btn-1 {
+        border-top-left-radius: 0; 
+        border-top-right-radius: 358.4px;
+        border-bottom-left-radius: 358.4px;
+        border-bottom-right-radius: 358.4px;
+    }
+    /* ===========> Chefs Section <=========== */
+    .chefs-section .chefs-content {
+        display: flex;
+        flex-direction: row;
+        flex-wrap:nowrap;
+    }
+    .chefs-section .chefs-content .chefs-card {
+        width: calc(calc(100% - 60px) / 3);
+    }
+    /* ===========> Gallery Section <=========== */
+    .gallery-section .gallery-content {
+        flex-direction: column;
+        flex-wrap: wrap;
+        height: 1150px;
+    }
+    .gallery-section .gallery-content .gallery-card {
+        width: calc(calc(100% - 40px) / 3);
+    }
+    .gallery-section .gallery-content .gallery-1 {
+        order: 1;
+    }
+    .gallery-section .gallery-content .gallery-2 {
+        order: 5;
+    }
+    .gallery-section .gallery-content .gallery-3 {
+        order: 2;
+    }
+    .gallery-section .gallery-content .gallery-4 {
+        order: 4;
+    }
+    .gallery-section .gallery-content .gallery-5 {
+        order: 3;
+    }
+    .gallery-section .gallery-content .gallery-6 {
+        order: 6;
+    }
+    .gallery-section .gallery-content .gallery-7 {
+        order: 7;
+    }
+    /* ===========> Contact Section <=========== */
+    .contact-section .contact-info {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .contact-section .contact-info .contact-box {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    .contact-section .contact-form .main-inputs {
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    .contact-section .contact-form .main-inputs .input {
+        width: calc(calc(100% - 15px) / 2);
+    }
+    /* ===========> Footer Section <=========== */
+    .footer-section .container {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    .footer-section .footer-about {
+        width: 25%;
+    }
+    .footer-section .footer-subscribe {
+        width: 50%;
+    }
+    .footer-section .footer-contact{
+        width: 25%;
+    }
+    .footer-section .footer-subscribe form {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    .footer-section .footer-subscribe form .footer-input {
+        width: 75%;
+    }
+    .footer-section .footer-subscribe form .subscribe-btn {
+        width: 25%;
+    }
+}
